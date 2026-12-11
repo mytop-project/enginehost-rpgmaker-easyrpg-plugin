@@ -30,7 +30,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch'
     permissions:
       contents: write
-    uses: mytop-project/enginehost/.github/workflows/resign-engine-release.yml@bed4f8c3a300c5f8bc55dd4bd184e38ab9c7beda
+    uses: Enginehost-project/enginehost/.github/workflows/resign-engine-release.yml@bed4f8c3a300c5f8bc55dd4bd184e38ab9c7beda
     with:
       tooling-sha: bed4f8c3a300c5f8bc55dd4bd184e38ab9c7beda
       source-tag: ${{ inputs.source-tag }}
